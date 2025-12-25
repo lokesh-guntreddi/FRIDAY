@@ -1,0 +1,26 @@
+# AI / LLM
+groq
+google-generativeai
+requests
+duckduckgo_search
+
+# Voice (STT + TTS)
+SpeechRecognition
+pyttsx3
+pyaudio
+
+# Desktop Automation & Vision
+pyautogui
+pillow
+pywinauto  # For UIA/accessibility clicking (optional, for Layer 2)
+pywin32  # For Windows API access (optional, for window detection)
+playwright  # For browser DOM control and form detection
+
+# Utilities
+python-dotenv
+logging
+psutil  # For system info intents
+pyperclip  # For clipboard management
+websockets  # For React overlay communication
+
+
